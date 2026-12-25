@@ -1,14 +1,14 @@
-<p align="center"><a href="https://astroskyoffical.github.io/crysis-remaster-unofficial/"><img src="media/poster.jpg" alt="Watch the playtest announcement"></a></p>
+<p align="center"><a href="https://astroskyoffical.github.io/crysis-path-tracing-mod/"><img src="media/poster.jpg" alt="Watch the playtest update"></a></p>
 
-**Thank you for being here.** [Watch the playtest announcement on the project page](https://astroskyoffical.github.io/crysis-remaster-unofficial/) (under 4 minutes, with captions).
+**Thank you for being here.** [Watch the playtest update on the project page](https://astroskyoffical.github.io/crysis-path-tracing-mod/) (under 4 minutes, with captions).
 
 <p align="center"><img src="images/hero.jpg" alt="The island from the cliff, path traced"></p>
 
-# Crysis Remaster (unofficial)
+# Crysis Path Tracing Mod (unofficial)
 
-**The original 2007 Crysis on a rebuilt engine: real-time path tracing, a new Vulkan renderer, proper multithreading and online co-op.**
+**A fan mod for the original 2007 Crysis: real-time path tracing, a new Vulkan renderer, proper multithreading and online co-op.**
 
-This is a fan project. It isn't made, checked or supported by Crytek, Electronic Arts, GOG or NVIDIA, and it has nothing to do with the official *Crysis Remastered* from 2020.
+This is a free fan mod. It isn't made, checked or supported by Crytek, Electronic Arts, GOG or NVIDIA. It isn't *Crysis Remastered* (2020), has nothing to do with that game and doesn't work with it.
 
 > **Status: beta, no download yet.** The build works and is being tested privately. Before anything is released, permission for the engine and some of the textures has to be settled.
 >
@@ -24,7 +24,7 @@ Thank you for making Crysis. This project exists because we love your game, and 
 
 This is an unofficial fan project, and Crytek has the final say over its work. If Crytek asks us to take something down, we will. That stays true if they say yes now and change their mind later.
 
-The same goes for every artist and modder whose work is used here. Please [open an issue](https://github.com/astroskyoffical/crysis-remaster-unofficial/issues) and we'll remove it.
+The same goes for every artist and modder whose work is used here. Please [open an issue](https://github.com/astroskyoffical/crysis-path-tracing-mod/issues) and we'll remove it.
 
 ## See the difference
 
@@ -41,8 +41,8 @@ Same build, same place, same time of day. The path-traced mode also brings dense
 - **Light that behaves like light.** Sun, sky, shadows, reflections and bounced light are traced instead of faked.
 - **It uses your processor.** The 2007 engine did nearly everything on one thread. This one spreads the work out.
 - **Play it together.** Host a game, send a code, and friends join you.
-- **One switch for graphics.** The first start picks settings for your PC, from *Low* up to *Crysis Actually Remastered*.
-- **Your original stays as it is.** The remaster lives in its own folder. Delete that folder and you're back to the original.
+- **One switch for graphics.** The first start picks settings for your PC, from *Low* up to *Path Tracing*.
+- **Your original stays as it is.** The mod lives in its own folder. Delete that folder and you're back to the original.
 
 ## Path tracing
 

@@ -1,6 +1,6 @@
 # Thank you
 
-This remaster is built on other people's work. Everything below was made by someone else, and we're grateful for it. If we missed you, or you'd like your work removed, please [open an issue](https://github.com/astroskyoffical/crysis-remaster-unofficial/issues).
+This mod is built on other people's work. Everything below was made by someone else, and we're grateful for it. If we missed you, or you'd like your work removed, please [open an issue](https://github.com/astroskyoffical/crysis-path-tracing-mod/issues).
 
 ## The game and its engine
 
@@ -8,7 +8,7 @@ Crysis, its characters, levels, models, sounds and music are the work of **Cryte
 
 This project runs on a **modified version of CryEngine 2, Crytek's own engine**. We changed a lot of it, but we didn't create it and don't own it. The path tracer and the Vulkan renderer were written for this project.
 
-**There is no free copy of Crysis here.** You need to own the game to play the remaster. [Get Crysis on GOG](https://www.gog.com/en/game/crysis).
+**There is no free copy of Crysis here.** You need to own the game to play the mod. [Get Crysis on GOG](https://www.gog.com/en/game/crysis).
 
 **If Crytek asks us to take something down, we will**, even if they said yes before.
 
