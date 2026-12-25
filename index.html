@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crysis Unofficial Remaster</title>
+<meta name="description" content="A fan-made remaster of Crysis (2007): real-time path tracing, a new Vulkan renderer and online co-op. Watch the playtest announcement.">
+<meta name="theme-color" content="#090c0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23090c0f'/%3E%3Cpath d='M22 9H10v14h12' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M5 28h22' stroke='%23e83a2d' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#090c0f;--panel:#11161a;--line:#2a3238;--text:#eef1f2;--soft:#a9b3b8;--red:#f0483a;--din:Bahnschrift,"DIN Alternate","DIN Condensed","Roboto Condensed","Arial Narrow",sans-serif;--body:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--body)}
+a{color:inherit;text-underline-offset:.22em}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{width:min(1560px,100% - 2*clamp(18px,4vw,64px));margin-inline:auto}
+h1,h2,h3{font-family:var(--din);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+
+/* first screen: thank you + film */
+.first{min-height:100svh;display:grid;grid-template-rows:auto 1fr;padding-bottom:36px}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0}
+.logo{font-family:var(--din);text-decoration:none;display:inline-block}
+.logo b{display:block;font-weight:500;font-size:28px;letter-spacing:.34em;line-height:1;padding-bottom:9px;border-bottom:2px solid var(--red)}
+.logo span{display:block;color:var(--red);font-size:12.5px;letter-spacing:.24em;padding-top:7px;line-height:1}
+nav{display:flex;gap:28px;font-size:16px}
+nav a{text-decoration:none;padding:8px 0}
+.stage{display:grid;grid-template-columns:minmax(290px,1fr) minmax(0,2.75fr);gap:clamp(28px,4vw,72px);align-items:center}
+h1{font-size:clamp(44px,4.2vw,76px);line-height:1.02;letter-spacing:-.005em}
+.thanks p{color:var(--soft);max-width:34ch;margin:24px 0 0}
+.thanks .sign{color:var(--text);margin-top:16px}
+.film{position:relative;border:1px solid var(--line);background:#000}
+.film::before,.film::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--text);pointer-events:none}
+.film::before{left:-7px;top:-7px;border-right:0;border-bottom:0}
+.film::after{right:-7px;bottom:-7px;border-left:0;border-top:0}
+video{display:block;width:100%;aspect-ratio:16/9;height:auto;max-height:78svh;background:#000}
+.sound{position:absolute;right:18px;top:18px;z-index:1;display:flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border:0;background:#c92a1e;color:#fff;font:600 16px var(--body);cursor:pointer}
+.sound:hover{background:#e03a2c}
+.sound[hidden]{display:none}
+
+section{padding:clamp(56px,8vw,120px) 0 0}
+h2{font-size:clamp(30px,3.2vw,50px)}
+.lead{color:var(--soft);max-width:64ch;margin:14px 0 30px}
+
+/* drag to compare */
+.cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);--x:50%;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none}
+.cmp .top{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.cmp i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.cmp i::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;transform:translate(-50%,-50%);border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23090c0f' stroke-width='3'%3E%3Cpath d='m17 14-8 8 8 8M27 14l8 8-8 8'/%3E%3C/svg%3E") center/100%}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp input:focus-visible~i{outline:3px solid var(--red)}
+.tag{position:absolute;top:14px;padding:5px 12px;background:rgb(9 12 15/.82);font:16px var(--din);letter-spacing:.04em;pointer-events:none}
+.tag.l{left:14px}.tag.r{right:14px}
+.note{color:var(--soft);font-size:15px;max-width:76ch;margin:14px 0 0}
+
+.duo{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,72px);align-items:center}
+.duo.flip{grid-template-columns:1fr 1.25fr}
+.duo img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.duo p{color:var(--soft);max-width:56ch;margin:16px 0 0}
+
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+th,td{text-align:left;padding:14px 18px 14px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th{font-weight:400;color:var(--soft);font-size:15px}
+tbody th{font-weight:400}
+td b{font:500 24px var(--din)}
+
+.need{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,72px)}
+.need ul{list-style:none;margin:20px 0 0;padding:0}
+.need li{padding:12px 0;border-bottom:1px solid var(--line)}
+.status{margin-top:clamp(56px,8vw,120px);background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(36px,5vw,72px) 0}
+.status p{color:var(--soft);max-width:66ch;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;margin-top:26px;border:1px solid var(--text);text-decoration:none;font-weight:600}
+.btn:hover{background:var(--text);color:var(--bg)}
+footer{padding:44px 0 56px;color:var(--soft);font-size:15px}
+footer p{max-width:84ch;margin:0 0 10px}
+
+@media(max-width:960px){
+ .first{display:block;min-height:0}
+ .stage,.duo,.duo.flip,.need{grid-template-columns:minmax(0,1fr)}
+ .stage{gap:26px}.thanks p{max-width:56ch;margin-top:16px}
+ .duo.flip img{order:-1}
+}
+@media(max-width:560px){
+ body{font-size:16px}header{padding:18px 0}
+ .logo b{font-size:23px}.logo span{font-size:10.5px}
+ nav{gap:18px}nav .opt{display:none}
+ .sound{right:10px;top:10px;min-height:44px;padding:0 14px}
+ .tag{font-size:14px;top:10px}.tag.l{left:10px}.tag.r{right:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="first wrap">
+ <header>
+  <a class="logo" href="#top" id="top" aria-label="Crysis Unofficial Remaster"><b>CRYSIS</b><span>UNOFFICIAL REMASTER</span></a>
+  <nav aria-label="Page"><a class="opt" href="#compare">Compare</a><a class="opt" href="#need">What you need</a><a href="https://github.com/astroskyoffical/crysis-remaster-unofficial">GitHub</a></nav>
+ </header>
+ <main class="stage">
+  <div class="thanks">
+   <h1>Thank&nbsp;you for&nbsp;being here.</h1>
+   <p>This started as a VR mod. Then I went off the deep end and kept going until it was a full remaster. Here's where it stands, bugs included.</p>
+   <p class="sign">AstroSky</p>
+  </div>
+  <div class="film">
+   <video id="v" controls autoplay muted playsinline preload="metadata" poster="media/poster.jpg" aria-label="Playtest announcement, 3 minutes 52 seconds, with captions in the picture">
+    <source src="media/announcement-540.mp4" type="video/mp4" media="(max-width: 700px)">
+    <source src="media/announcement-1080.mp4" type="video/mp4">
+    <a href="media/announcement-1080.mp4">Watch the playtest announcement</a>
+   </video>
+   <button class="sound" id="s" type="button" hidden>Play with sound</button>
+  </div>
+ </main>
+</div>
+
+<section class="wrap" id="compare">
+ <h2>Same spot, new light</h2>
+ <p class="lead">Drag across the picture. Sun, sky, shadows, reflections and bounced light are traced in real time, and the clouds are real volumes that cast their own shadows.</p>
+ <div class="cmp" id="c">
+  <img src="images/wipe_classic.jpg" width="1600" height="900" loading="lazy" alt="The bay from the cliff in classic mode, with a grey sky and pale water">
+  <img class="top" src="images/wipe_traced.jpg" width="1600" height="900" loading="lazy" alt="The same view with path tracing: blue sky, white clouds, deep blue and turquoise water">
+  <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Share of the picture shown with path tracing">
+  <i></i><span class="tag l">Path tracing</span><span class="tag r">Classic mode</span>
+ </div>
+ <p class="note">Both sides are frames from this remaster. Classic mode is our own, not the untouched 2007 game, and its sky is duller than the original's.</p>
+</section>
+
+<section class="wrap duo">
+ <img src="images/shot_jeep.jpg" width="1200" height="676" loading="lazy" alt="The co-op spawn menu with jeeps, trucks, boats and a helicopter to choose from">
+ <div>
+  <h2>Bring your friends</h2>
+  <p>Host a game, send the code, and they drop in next to you. Up to 20 players can share the island, with a spawn menu, a gravity gun and a physics gun.</p>
+  <p>The host runs the world: time of day, flying, god mode, and who gets kicked. The connection is encrypted. Only share your code with people you trust, because it's how their PC finds yours.</p>
+ </div>
+</section>
+
+<section class="wrap duo flip">
+ <div>
+  <h2>An engine that uses your whole processor</h2>
+  <p>The 2007 engine did nearly everything on one thread. This one draws one frame while it works out the next, and spreads the rest over many cores.</p>
+  <div class="scroll"><table>
+   <thead><tr><th scope="col">CPU test, 720p</th><th scope="col">Old threading</th><th scope="col">New threading</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Average fps</th><td>156</td><td><b>267</b></td></tr>
+    <tr><th scope="row">1% low</th><td>86</td><td><b>143</b></td></tr>
+    <tr><th scope="row">Busy cores</th><td>1.5</td><td><b>5.6</b></td></tr>
+   </tbody>
+  </table></div>
+  <p class="note">Island CPU timedemo on a Ryzen 9 9950X3D and RTX 5080, path tracing off. Both columns are this build, with the new threading off and on.</p>
+ </div>
+ <img src="images/shot_sunset.jpg" width="1200" height="676" loading="lazy" alt="A soldier on the beach at sunset, with the sun reflected in the wet sand">
+</section>
+
+<section class="wrap need" id="need">
+ <div>
+  <h2>What you'll need</h2>
+  <ul>
+   <li>Your own copy of Crysis from GOG, in English, with no mods</li>
+   <li>Windows 10 or 11, 64-bit</li>
+   <li>An NVIDIA RTX graphics card</li>
+   <li>16 GB of memory</li>
+   <li>An SSD with about 35 GB free</li>
+  </ul>
+ </div>
+ <div>
+  <h2>What still needs work</h2>
+  <ul>
+   <li>Water can act a little like jello</li>
+   <li>Classic mode's sky is too dull</li>
+   <li>One cutscene shows a black picture</li>
+   <li>The story hasn't been played from start to finish</li>
+   <li>Co-op between separate PCs over the internet still needs testing</li>
+  </ul>
+ </div>
+</section>
+
+<div class="status">
+ <div class="wrap">
+  <h2>The playtest is private for now</h2>
+  <p>There's no public download yet. Permission for the engine and some of the textures has to be settled first. The game's own files will never be included, so you'll need to own Crysis.</p>
+  <a class="btn" href="https://github.com/astroskyoffical/crysis-remaster-unofficial#readme">Read the details on GitHub</a>
+ </div>
+</div>
+
+<footer class="wrap">
+ <p>Thank you to Crytek, for a game people still talk about almost twenty years later. If you don't own Crysis, please buy it.</p>
+ <p>This is a fan project. It isn't made, checked or supported by Crytek, Electronic Arts, GOG or NVIDIA. Crysis and CryEngine are trademarks of Crytek. All other names belong to their owners. <a href="https://github.com/astroskyoffical/crysis-remaster-unofficial/blob/main/CREDITS.md">Credits</a></p>
+</footer>
+<script>
+const v=document.getElementById('v'),s=document.getElementById('s'),c=document.getElementById('c');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause()}
+s.hidden=false; // browsers only let a film start by itself without sound
+s.onclick=()=>{v.muted=false;v.volume=.8;v.currentTime=0;v.play();s.hidden=true;v.focus()};
+v.addEventListener('volumechange',()=>{if(!v.muted)s.hidden=true});
+c.querySelector('input').oninput=e=>c.style.setProperty('--x',e.target.value+'%');
+</script>
+</body>
+</html>

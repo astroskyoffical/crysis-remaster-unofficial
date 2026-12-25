@@ -1,3 +1,7 @@
+<p align="center"><a href="https://astroskyoffical.github.io/crysis-remaster-unofficial/"><img src="media/poster.jpg" alt="Watch the playtest announcement"></a></p>
+
+**Thank you for being here.** [Watch the playtest announcement on the project page](https://astroskyoffical.github.io/crysis-remaster-unofficial/) (under 4 minutes, with captions).
+
 <p align="center"><img src="images/hero.jpg" alt="The island from the cliff, path traced"></p>
 
 # Crysis Remaster (unofficial)
