@@ -14,8 +14,7 @@ This project runs on a **modified version of CryEngine 2, Crytek's own engine**.
 
 ## Nanosuit textures
 
-Based on [NanoSuit Ultra (Classic)](https://www.nexusmods.com/crysis/mods/171) by **Chrome235**, used with the author's permission.
-
+Based on [NanoSuit Ultra (Classic)](https://www.nexusmods.com/crysis/mods/171) by **Chrome235**, 
 ## Community textures
 
 Many of the terrain, rock, bark, road and building textures come from [Crysis Original Style HD](https://www.moddb.com/mods/crysis-original-vanilla-style-hd), uploaded to ModDB by **Trongetsoutofsystem**. It's a collection that brings together other modders' work, and its page names these sources:
