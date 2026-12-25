@@ -16,6 +16,16 @@ This is a fan project. It isn't made, checked or supported by Crytek, Electronic
 >
 > It runs on a modified version of CryEngine 2, which belongs to Crytek. [Everyone whose work is in this project](CREDITS.md)
 
+## Thank you, Crytek
+
+Thank you for making Crysis. This project exists because we love your game, and we fully support you and your work. If you enjoy what you see here, please buy Crysis.
+
+## Takedown requests
+
+This is an unofficial fan project, and Crytek has the final say over its work. If Crytek asks us to take something down, we will. That stays true if they say yes now and change their mind later.
+
+The same goes for every artist and modder whose work is used here. Please [open an issue](https://github.com/astroskyoffical/crysis-remaster-unofficial/issues) and we'll remove it.
+
 ## See the difference
 
 Same build, same place, same time of day. The path-traced mode also brings denser grass and some of the scanned models.

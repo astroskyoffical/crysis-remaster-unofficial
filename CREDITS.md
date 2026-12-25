@@ -10,6 +10,8 @@ This project runs on a **modified version of CryEngine 2, Crytek's own engine**.
 
 **There is no free copy of Crysis here.** You need to own the game to play the remaster. [Get Crysis on GOG](https://www.gog.com/en/game/crysis).
 
+**If Crytek asks us to take something down, we will**, even if they said yes before.
+
 ## Nanosuit textures
 
 Based on [NanoSuit Ultra (Classic)](https://www.nexusmods.com/crysis/mods/171) by **Chrome235**, used with the author's permission.
