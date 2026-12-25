@@ -12,7 +12,9 @@ This is a fan project. It isn't made, checked or supported by Crytek, Electronic
 
 > **Status: beta, no download yet.** The build works and is being tested privately. Before anything is released, permission for the engine and some of the textures has to be settled.
 >
-> **You will need your own copy of the original Crysis (GOG version).** The game's own files will not be included.
+> **You will need your own copy of the original Crysis (GOG version).** The game's own files will not be included. There is no free copy of Crysis here. [Get Crysis on GOG](https://www.gog.com/en/game/crysis).
+>
+> It runs on a modified version of CryEngine 2, which belongs to Crytek. [Everyone whose work is in this project](CREDITS.md)
 
 ## See the difference
 

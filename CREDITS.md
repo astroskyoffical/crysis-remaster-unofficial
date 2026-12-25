@@ -1,18 +1,52 @@
-# Credits
+# Thank you
 
-Crysis, its characters, levels, sounds and music are the work of **Crytek** and belong to their owners. This is an unofficial fan project.
+This remaster is built on other people's work. Everything below was made by someone else, and we're grateful for it. If we missed you, or you'd like your work removed, please [open an issue](https://github.com/astroskyoffical/crysis-remaster-unofficial/issues).
+
+## The game and its engine
+
+Crysis, its characters, levels, models, sounds and music are the work of **Crytek** and belong to their owners.
+
+This project runs on a **modified version of CryEngine 2, Crytek's own engine**. We changed a lot of it, but we didn't create it and don't own it. The path tracer and the Vulkan renderer were written for this project.
+
+**There is no free copy of Crysis here.** You need to own the game to play the remaster. [Get Crysis on GOG](https://www.gog.com/en/game/crysis).
 
 ## Nanosuit textures
 
 Based on [NanoSuit Ultra (Classic)](https://www.nexusmods.com/crysis/mods/171) by **Chrome235**, used with the author's permission.
 
-## Community texture packs
+## Community textures
 
-Terrain, rock, bark, road and building textures by Crysis modders. We're still collecting the names. If your work is in the pictures or the video, please open an issue so we can credit you or take it out.
+Many of the terrain, rock, bark, road and building textures come from [Crysis Original Style HD](https://www.moddb.com/mods/crysis-original-vanilla-style-hd), uploaded to ModDB by **Trongetsoutofsystem**. It's a collection that brings together other modders' work, and its page names these sources:
+
+- **Rygel's** texture pack
+- the **2016 and 2018** Crysis texture packs
+- **Best of Both Worlds**
+
+We're still matching single textures to the people who made them, so this list isn't complete.
+
+Some files in these packs carry the names of materials from [ambientCG](https://ambientcg.com) (CC0).
+
+## Faces
+
+Skin detail made from **Infinite, 3D Head Scan by Lee Perry-Smith**, licensed under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). Based on a work at www.triplegangers.com. Changed for this project: turned into a small repeating skin texture.
 
 ## Scanned rocks, cliffs, trunks and sand
 
-[Poly Haven](https://polyhaven.com) (CC0)
+From [Poly Haven](https://polyhaven.com), which gives its work away under CC0. Credit isn't required, but these people earned it:
+
+| Artist | Scans |
+|---|---|
+| Amal Kumar | [Dark Rock 02](https://polyhaven.com/a/dark_rock_02) |
+| Charlotte Baglioni | [Japanese Hackberry Bark](https://polyhaven.com/a/japanese_hackberry_bark), [Sand 02](https://polyhaven.com/a/sand_02), [Sand 03](https://polyhaven.com/a/sand_03) |
+| Dario Barresi | [Cliff Side](https://polyhaven.com/a/cliff_side), [Leaves Forest Ground](https://polyhaven.com/a/leaves_forest_ground), [Mountainside](https://polyhaven.com/a/mountainside), [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03), [Namaqualand Boulder 05](https://polyhaven.com/a/namaqualand_boulder_05), [Rock Face 01](https://polyhaven.com/a/rock_face_01), [Rock Face 02](https://polyhaven.com/a/rock_face_02), [Rock Face 03](https://polyhaven.com/a/rock_face_03), [Stone 01](https://polyhaven.com/a/stone_01) |
+| Dimitrios Savva | [Leaves Forest Ground](https://polyhaven.com/a/leaves_forest_ground), [Palm Tree Bark](https://polyhaven.com/a/palm_tree_bark), [Rock Boulder Dry](https://polyhaven.com/a/rock_boulder_dry), [Seaside Rock](https://polyhaven.com/a/seaside_rock) |
+| Greg Zaal | [Namaqualand Boulder 02](https://polyhaven.com/a/namaqualand_boulder_02), [Namaqualand Boulder 06](https://polyhaven.com/a/namaqualand_boulder_06) |
+| James Ray Cock | [Cliff Side](https://polyhaven.com/a/cliff_side) |
+| Jenelle van Heerden | [Cliff Side](https://polyhaven.com/a/cliff_side), [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02), [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03), [Namaqualand Boulder 04](https://polyhaven.com/a/namaqualand_boulder_04), [Namaqualand Boulder 05](https://polyhaven.com/a/namaqualand_boulder_05), [Namaqualand Boulder 06](https://polyhaven.com/a/namaqualand_boulder_06), [Rock 07](https://polyhaven.com/a/rock_07), [Rock 09](https://polyhaven.com/a/rock_09), [Root Cluster 01](https://polyhaven.com/a/root_cluster_01), [Root Cluster 02](https://polyhaven.com/a/root_cluster_02), [Single Root](https://polyhaven.com/a/single_root) |
+| Kless Gyzen | [Rock Moss Set 01](https://polyhaven.com/a/rock_moss_set_01), [Rock Moss Set 02](https://polyhaven.com/a/rock_moss_set_02) |
+| Rico Cilliers | [Boulder 01](https://polyhaven.com/a/boulder_01), [Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02), [Coast Land Rocks 03](https://polyhaven.com/a/coast_land_rocks_03), [Coast Land Rocks 04](https://polyhaven.com/a/coast_land_rocks_04), [Coast Line 01](https://polyhaven.com/a/coast_line_01), [Coast Line 02](https://polyhaven.com/a/coast_line_02), [Coast Rocks 01](https://polyhaven.com/a/coast_rocks_01), [Coast Rocks 02](https://polyhaven.com/a/coast_rocks_02), [Coast Rocks 03](https://polyhaven.com/a/coast_rocks_03), [Coastal Cliff 01](https://polyhaven.com/a/coastal_cliff_01), [Coastal Cliff 04](https://polyhaven.com/a/coastal_cliff_04), [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02), [Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01), [Lichen Rock](https://polyhaven.com/a/lichen_rock), [Mountainside](https://polyhaven.com/a/mountainside), [Namaqualand Boulder 02](https://polyhaven.com/a/namaqualand_boulder_02), [Palm Tree Bark](https://polyhaven.com/a/palm_tree_bark), [Rock Boulder Dry](https://polyhaven.com/a/rock_boulder_dry), [Rock Face 02](https://polyhaven.com/a/rock_face_02), [Rock Face 03](https://polyhaven.com/a/rock_face_03), [Root Cluster 01](https://polyhaven.com/a/root_cluster_01), [Sand Rocks Small 01](https://polyhaven.com/a/sand_rocks_small_01), [Stone 01](https://polyhaven.com/a/stone_01) |
+| Rob Tuytel | [Aerial Beach 01](https://polyhaven.com/a/aerial_beach_01), [Aerial Beach 03](https://polyhaven.com/a/aerial_beach_03), [Coast Land Rocks 02](https://polyhaven.com/a/coast_land_rocks_02), [Coast Land Rocks 03](https://polyhaven.com/a/coast_land_rocks_03), [Coast Land Rocks 04](https://polyhaven.com/a/coast_land_rocks_04), [Coast Line 01](https://polyhaven.com/a/coast_line_01), [Coast Line 02](https://polyhaven.com/a/coast_line_02), [Coast Rocks 01](https://polyhaven.com/a/coast_rocks_01), [Coast Rocks 02](https://polyhaven.com/a/coast_rocks_02), [Coast Rocks 03](https://polyhaven.com/a/coast_rocks_03), [Coast Rocks 05](https://polyhaven.com/a/coast_rocks_05), [Coast Sand 01](https://polyhaven.com/a/coast_sand_01), [Coastal Cliff 01](https://polyhaven.com/a/coastal_cliff_01), [Coastal Cliff 02](https://polyhaven.com/a/coastal_cliff_02), [Coastal Cliff 04](https://polyhaven.com/a/coastal_cliff_04), [Dead Tree Trunk](https://polyhaven.com/a/dead_tree_trunk), [Forest Ground 01](https://polyhaven.com/a/forrest_ground_01), [Sand Rocks Small 01](https://polyhaven.com/a/sand_rocks_small_01), [Tree Stump 01](https://polyhaven.com/a/tree_stump_01), [Tree Stump 02](https://polyhaven.com/a/tree_stump_02) |
+| eye-candy.xyz | [Damp Sand](https://polyhaven.com/a/damp_sand) |
 
 ## Scanned props
 
@@ -37,10 +71,11 @@ Licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/li
 | [Stranded fishing bost, Woodden boat, Coast](https://sketchfab.com/3d-models/stranded-fishing-bost-woodden-boat-coast-ddabca1c872e437db4f5bbd559746fb8) | [Metazeon](https://sketchfab.com/Metazeon) |
 | [Weathered Wooden Crate](https://sketchfab.com/3d-models/weathered-wooden-crate-b71852eee7d5434896529c6cf418c605) | [craggle](https://sketchfab.com/craggle) |
 | [Wooden boat wreck 500k](https://sketchfab.com/3d-models/wooden-boat-wreck-500k-595934a89fb04653932eebcdabb78cc7) | [Mike Caronna](https://sketchfab.com/lightdatavision) |
-| Croatia Old Boat 01 | [Kai Christmann](https://sketchfab.com/kai_am_rhein) |
+| [Croatia Old Boat 01](https://sketchfab.com/3d-models/croatia-old-boat-01-7e6c7c3a933246d6896ff31e15bd9233) | [Kai Christmann](https://sketchfab.com/kai_am_rhein) |
 
 ## Software
 
-- NVIDIA DLSS and Ray Reconstruction
+- NVIDIA DLSS, Ray Reconstruction and Frame Generation
+- Snapdragon Game Super Resolution 2, copyright (c) 2024 Qualcomm Innovation Center, Inc. (BSD-3-Clause)
 - Microsoft DirectStorage
 - FMOD sound system by Firelight Technologies, from the original game
