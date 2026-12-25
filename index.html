@@ -30,6 +30,8 @@ nav a{text-decoration:none;padding:8px 0}
 h1{font-size:clamp(44px,4.2vw,76px);line-height:1.02;letter-spacing:-.005em}
 .thanks p{color:var(--soft);max-width:34ch;margin:24px 0 0}
 .thanks .sign{color:var(--text);margin-top:16px}
+.thanks .own{margin-top:28px;padding:16px 18px;background:var(--panel);border-top:2px solid var(--red);font-size:16px}
+.own b{display:block;color:var(--text)}
 .film{position:relative;border:1px solid var(--line);background:#000}
 .film::before,.film::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--text);pointer-events:none}
 .film::before{left:-7px;top:-7px;border-right:0;border-bottom:0}
@@ -71,6 +73,7 @@ td b{font:500 24px var(--din)}
 .need ul{list-style:none;margin:20px 0 0;padding:0}
 .need li{padding:12px 0;border-bottom:1px solid var(--line)}
 .status{margin-top:clamp(56px,8vw,120px);background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(36px,5vw,72px) 0}
+.status b{color:var(--text)}
 .status p{color:var(--soft);max-width:66ch;margin:14px 0 0}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;margin-top:26px;border:1px solid var(--text);text-decoration:none;font-weight:600}
 .btn:hover{background:var(--text);color:var(--bg)}
@@ -104,6 +107,7 @@ footer p{max-width:84ch;margin:0 0 10px}
    <h1>Thank&nbsp;you for&nbsp;being here.</h1>
    <p>This started as a VR mod. Then I went off the deep end and kept going until it was a full remaster. Here's where it stands, bugs included.</p>
    <p class="sign">AstroSky</p>
+   <p class="own"><b>You need your own copy of Crysis to play.</b> This is a remaster of a game you already own. <a href="https://www.gog.com/en/game/crysis">Get Crysis on GOG</a></p>
   </div>
   <div class="film">
    <video id="v" controls autoplay muted playsinline preload="metadata" poster="media/poster.jpg" aria-label="Playtest announcement, 3 minutes 52 seconds, with captions in the picture">
@@ -180,7 +184,8 @@ footer p{max-width:84ch;margin:0 0 10px}
 <div class="status">
  <div class="wrap">
   <h2>The playtest is private for now</h2>
-  <p>There's no public download yet. Permission for the engine and some of the textures has to be settled first. The game's own files will never be included, so you'll need to own Crysis.</p>
+  <p>There's no public download yet. Permission for the engine and some of the textures has to be settled first. To hear when the download opens, press Watch on GitHub.</p>
+  <p><b>You will need your own copy of the original Crysis (GOG version).</b> The game's own files won't be included, and setup checks for your copy.</p>
   <a class="btn" href="https://github.com/astroskyoffical/crysis-remaster-unofficial#readme">Read the details on GitHub</a>
  </div>
 </div>

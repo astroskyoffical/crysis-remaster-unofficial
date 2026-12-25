@@ -8,7 +8,7 @@ Based on [NanoSuit Ultra (Classic)](https://www.nexusmods.com/crysis/mods/171) b
 
 ## Community texture packs
 
-Terrain, rock, bark, road and building textures by Crysis modders. *Names still to be added before this page goes public.*
+Terrain, rock, bark, road and building textures by Crysis modders. We're still collecting the names. If your work is in the pictures or the video, please open an issue so we can credit you or take it out.
 
 ## Scanned rocks, cliffs, trunks and sand
 
